@@ -1,0 +1,5 @@
+interface:
+  display_name: "Get started"
+  short_description: "See what WiseOrg can answer and try it"
+  brand_color: "#161515"
+  default_prompt: "Show me what WiseOrg can do with my company's data."

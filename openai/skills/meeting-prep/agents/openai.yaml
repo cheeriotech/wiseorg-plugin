@@ -1,0 +1,5 @@
+interface:
+  display_name: "Meeting prep"
+  short_description: "A short brief before a customer call"
+  brand_color: "#161515"
+  default_prompt: "Prepare me for my next customer meeting using WiseOrg."

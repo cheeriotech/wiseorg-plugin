@@ -1,0 +1,5 @@
+interface:
+  display_name: "Renewal pipeline"
+  short_description: "Upcoming renewals with ARR, owner and risk"
+  brand_color: "#161515"
+  default_prompt: "List our renewals in the next 90 days from WiseOrg."

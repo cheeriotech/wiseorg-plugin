@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deep research with Wise"
+  short_description: "Ask Wise a question across many sources"
+  brand_color: "#161515"
+  default_prompt: "Ask Wise, WiseOrg's research agent:"
