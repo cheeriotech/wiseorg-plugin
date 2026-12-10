@@ -1,0 +1,5 @@
+interface:
+  display_name: "Account health review"
+  short_description: "Check one customer's health and risks"
+  brand_color: "#161515"
+  default_prompt: "Review the health of this account in WiseOrg:"

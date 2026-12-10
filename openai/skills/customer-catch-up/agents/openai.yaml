@@ -1,0 +1,5 @@
+interface:
+  display_name: "Customer catch-up"
+  short_description: "A dated timeline of what happened with a customer"
+  brand_color: "#161515"
+  default_prompt: "Catch me up on what happened with this customer in the last 30 days:"

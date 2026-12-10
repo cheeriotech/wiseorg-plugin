@@ -1,0 +1,5 @@
+interface:
+  display_name: "Meeting follow-up"
+  short_description: "Decisions, action items and a recap draft"
+  brand_color: "#161515"
+  default_prompt: "Write the follow-up for my most recent meeting in WiseOrg."
