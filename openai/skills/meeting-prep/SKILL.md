@@ -1,6 +1,6 @@
 ---
 name: meeting-prep
-description: Prepare a short brief before a meeting with a customer, using WiseOrg's account record, past meetings and emails. Use when asked to prep for a call, brief before a meeting, or "what should I know before I meet <customer>".
+description: "Prepare a short brief before a meeting with a customer, using WiseOrg's account record, past meetings and emails. Use when asked to prep for a call, brief before a meeting, or \"what should I know before I meet <customer>\"."
 ---
 
 # Meeting prep

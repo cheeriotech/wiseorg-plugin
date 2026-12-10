@@ -1,6 +1,6 @@
 ---
 name: deep-research
-description: Hand a question that needs judgement across many sources to Wise, WiseOrg's research agent, and bring back its answer with sources. Use for "why" questions, comparisons across many accounts, or anything the direct lookups can't settle, or when the person says "ask Wise".
+description: "Hand a question that needs judgement across many sources to Wise, WiseOrg's research agent, and bring back its answer with sources. Use for \"why\" questions, comparisons across many accounts, or anything the direct lookups can't settle, or when the person says \"ask Wise\"."
 ---
 
 # Deep research with Ask Wise

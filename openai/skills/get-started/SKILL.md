@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Introduce WiseOrg and show what it can answer. Use when someone has just connected WiseOrg, asks what WiseOrg can do, or asks how to use it.
+description: "Introduce WiseOrg and show what it can answer. Use when someone has just connected WiseOrg, asks what WiseOrg can do, or asks how to use it."
 ---
 
 # Get started with WiseOrg
