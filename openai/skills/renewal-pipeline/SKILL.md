@@ -1,6 +1,6 @@
 ---
 name: renewal-pipeline
-description: List customer renewals coming up in a time window from the WiseOrg account book, with ARR, owner and risk, and flag the ones that need attention. Use for renewal forecasts, "who renews this month/quarter", or a renewal risk list.
+description: "List customer renewals coming up in a time window from the WiseOrg account book, with ARR, owner and risk, and flag the ones that need attention. Use for renewal forecasts, \"who renews this month/quarter\", or a renewal risk list."
 ---
 
 # Renewal pipeline

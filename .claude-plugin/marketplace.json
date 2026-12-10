@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "wiseorg",
-      "source": "./",
+      "source": "./wiseorg",
       "description": "WiseOrg's MCP server and skills for account reviews, renewals, meeting prep and follow-up, customer catch-ups and deep research."
     }
   ]

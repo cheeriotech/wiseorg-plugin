@@ -1,6 +1,6 @@
 ---
 name: meeting-follow-up
-description: Turn a WiseOrg meeting into a follow-up: decisions, action items with owners and due dates, and a draft recap message for the person to send. Use after a call, or when asked for a meeting recap, notes, action items or a follow-up email.
+description: "Turn a WiseOrg meeting into a follow-up: decisions, action items with owners and due dates, and a draft recap message for the person to send. Use after a call, or when asked for a meeting recap, notes, action items or a follow-up email."
 ---
 
 # Meeting follow-up

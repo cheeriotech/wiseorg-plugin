@@ -1,6 +1,6 @@
 ---
 name: customer-catch-up
-description: Catch up on everything that happened with a customer over a period, as a dated timeline from WiseOrg's meetings, emails, tickets and documents. Use when asked what happened with an account, for a customer history, or to get up to speed after time away.
+description: "Catch up on everything that happened with a customer over a period, as a dated timeline from WiseOrg's meetings, emails, tickets and documents. Use when asked what happened with an account, for a customer history, or to get up to speed after time away."
 ---
 
 # Customer catch-up

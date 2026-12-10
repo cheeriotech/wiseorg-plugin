@@ -1,6 +1,6 @@
 ---
 name: account-health-review
-description: Review one customer account's health in WiseOrg (ARR, renewal, owner, churn risk, recent activity) and say what needs attention. Use when asked how an account is doing, whether a customer is at risk, or for an account health check.
+description: "Review one customer account's health in WiseOrg (ARR, renewal, owner, churn risk, recent activity) and say what needs attention. Use when asked how an account is doing, whether a customer is at risk, or for an account health check."
 ---
 
 # Account health review

@@ -3,13 +3,26 @@
   "displayName": "WiseOrg",
   "version": "1.0.0",
   "description": "Your company brain in Claude: customer accounts, meetings, emails, documents and tasks from WiseOrg, with skills for account health reviews, renewal pipelines, meeting prep and follow-up, customer catch-ups and deep research with Ask Wise.",
-  "author": { "name": "WiseOrg AI", "email": "support@wiseorg.ai", "url": "https://wiseorg.ai" },
+  "author": {
+    "name": "WiseOrg AI",
+    "email": "support@wiseorg.ai",
+    "url": "https://wiseorg.ai"
+  },
   "homepage": "https://wiseorg.ai/ai-apps",
   "repository": "https://github.com/cheeriotech/wiseorg-plugin",
   "license": "MIT",
-  "keywords": ["customer success", "crm", "meetings", "renewals", "churn", "company brain", "knowledge base"],
+  "keywords": [
+    "customer success",
+    "crm",
+    "meetings",
+    "renewals",
+    "churn",
+    "company brain",
+    "knowledge base"
+  ],
   "documentationUrl": "https://wiseorg.ai/ai-apps",
   "supportUrl": "https://wiseorg.ai/support",
   "privacyPolicyUrl": "https://wiseorg.ai/privacy",
-  "termsOfServiceUrl": "https://wiseorg.ai/terms"
+  "termsOfServiceUrl": "https://wiseorg.ai/terms",
+  "icon": ".claude-plugin/icon.png"
 }

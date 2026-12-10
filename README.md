@@ -2,6 +2,12 @@
 
 WiseOrg is a company brain: it connects a company's CRM, meetings, email, documents and support tools into one picture of every customer. This plugin brings WiseOrg into Claude (Claude.ai, Claude Desktop, Claude Code) and into ChatGPT and Codex.
 
+## Layout
+
+- `wiseorg/` is the Claude plugin (Claude.ai, Claude Desktop, Claude Code): `.claude-plugin/plugin.json`, `.mcp.json` and `skills/`.
+- `openai/` is the ChatGPT and Codex plugin package: `plugin.json`, `mcp.json`, `assets/` and a copy of the same `skills/`. Upload it as a ZIP of that folder's contents.
+- `sync-skills.sh` copies `wiseorg/skills` into `openai/skills` after a skill changes.
+
 ## What it contains
 
 - **The WiseOrg MCP server**, a remote server at `https://app.wiseorg.ai/mcp`. Signing in uses OAuth with your WiseOrg account; nothing is installed or run locally.
