@@ -1,0 +1,15 @@
+{
+  "name": "wiseorg",
+  "description": "WiseOrg for Claude: the WiseOrg MCP server plus customer-success skills.",
+  "owner": {
+    "name": "WiseOrg AI",
+    "email": "support@wiseorg.ai"
+  },
+  "plugins": [
+    {
+      "name": "wiseorg",
+      "source": "./",
+      "description": "WiseOrg's MCP server and skills for account reviews, renewals, meeting prep and follow-up, customer catch-ups and deep research."
+    }
+  ]
+}

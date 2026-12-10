@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "wiseorg": {
+      "type": "streamable-http",
+      "url": "https://app.wiseorg.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.wiseorg.ai/mcp/oauth/authorize",
+            "tokenUrl": "https://app.wiseorg.ai/mcp/oauth/token",
+            "registrationUrl": "https://app.wiseorg.ai/mcp/oauth/register",
+            "resource": "https://app.wiseorg.ai/mcp",
+            "defaultScopes": ["wiseorg"],
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}

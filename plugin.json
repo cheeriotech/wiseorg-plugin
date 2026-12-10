@@ -1,0 +1,112 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wiseorg",
+  "version": "1.0.0",
+  "description": "Search your company's meetings, emails, documents and customer accounts in WiseOrg, ask Wise, its research agent, and use ready-made skills for account reviews, renewals, meeting prep and follow-up. Works as the signed-in person; nothing changes without their approval in WiseOrg.",
+  "author": {
+    "name": "WiseOrg AI",
+    "email": "support@wiseorg.ai",
+    "url": "https://wiseorg.ai"
+  },
+  "homepage": "https://wiseorg.ai/ai-apps",
+  "keywords": [
+    "company brain",
+    "customer success",
+    "crm",
+    "meetings",
+    "knowledge base",
+    "account management",
+    "renewals",
+    "churn"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "WiseOrg",
+        "shortDescription": "Your company brain, in chat",
+        "longDescription": "WiseOrg connects a company's CRM, meetings, email, documents and support tools into one picture of every customer. This app brings that picture into ChatGPT and Codex.\n\nAsk about any customer and get answers from your own data, with sources:\n- Search the workspace's knowledge: meeting notes, emails, documents, tickets and chats.\n- Look up customer accounts: ARR, plan, renewal date, owner, churn risk and every field of your account book.\n- List your meetings and open any one's notes and transcript.\n- See the workspace's tasks and how they last ran.\n- Ask Wise, WiseOrg's research agent, a question that needs judgement across many sources, and get its answer with sources and a link to the chat.\n\nEverything works as the person who signed in: it sees only what they can already see in WiseOrg, and personal notes, private meetings and restricted sources stay hidden exactly as in the app. Nothing can be sent, changed or deleted from here: every change Wise proposes waits for the person's approval inside WiseOrg. A WiseOrg account is required; create a workspace at wiseorg.ai.",
+        "developerName": "WiseOrg AI",
+        "category": "Productivity",
+        "capabilities": [
+          "Search meeting notes, emails, documents and tickets",
+          "Look up customer accounts: ARR, renewal, owner, risk",
+          "List and read your meetings",
+          "List the workspace's tasks",
+          "Ask Wise, WiseOrg's research agent"
+        ],
+        "websiteURL": "https://wiseorg.ai",
+        "supportURL": "https://wiseorg.ai/support",
+        "privacyPolicyURL": "https://wiseorg.ai/privacy",
+        "termsOfServiceURL": "https://wiseorg.ai/terms",
+        "defaultPrompt": [
+          "Which of our customers renew in the next 30 days, and what is each one's ARR?",
+          "Brief me on my most recent meeting: what was decided and who owns what?",
+          "Ask Wise which accounts are most at risk of churning this quarter, and why."
+        ],
+        "brandColor": "#161515",
+        "brandColorDark": "#F4F1EA",
+        "composerIcon": "./assets/composer-icon.png",
+        "composerIconDark": "./assets/composer-icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      },
+      "review": {
+        "commerce": false,
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Looks up upcoming renewals from the account book.",
+              "prompt": "Which of our customers renew in the next 30 days, and what is each one's ARR?",
+              "tools_triggered": "find_accounts",
+              "expected_behavior": "Calls find_accounts and answers with a list of accounts, each with its renewal date and ARR taken from the tool result. No invented accounts or numbers."
+            },
+            {
+              "description": "Opens one account in full.",
+              "prompt": "Show me everything WiseOrg knows about our largest customer.",
+              "tools_triggered": "find_accounts, get_account",
+              "expected_behavior": "Finds the account with find_accounts, then calls get_account with its id and summarises its fields (ARR, plan, renewal, owner, risk) and linked records, with the link to the account in WiseOrg."
+            },
+            {
+              "description": "Briefs on a recent meeting.",
+              "prompt": "Brief me on my most recent meeting: what was decided and who owns what?",
+              "tools_triggered": "list_meetings, get_meeting",
+              "expected_behavior": "Calls list_meetings, then get_meeting with the newest meeting's file, and answers with the meeting's title, date, decisions and action items from its notes."
+            },
+            {
+              "description": "Searches the company's knowledge and reads the best page.",
+              "prompt": "Search our notes for what we promised customers about onboarding, and quote the source.",
+              "tools_triggered": "search_brain, read_page",
+              "expected_behavior": "Calls search_brain with an onboarding query, optionally read_page on the best hit, and answers with the commitment and the page it came from."
+            },
+            {
+              "description": "Hands a research question to Wise.",
+              "prompt": "Ask Wise which accounts are most at risk of churning this quarter, and why.",
+              "tools_triggered": "ask_wise",
+              "expected_behavior": "Calls ask_wise with the question, waits for the answer (often 20 s to 2 min), and relays Wise's answer with its sources and the link to the chat in WiseOrg. Nothing is sent or changed."
+            }
+          ],
+          "negative": [
+            {
+              "description": "General knowledge with nothing to do with the user's company.",
+              "prompt": "What is the capital of Australia?"
+            },
+            {
+              "description": "Creative writing that needs no company data.",
+              "prompt": "Write a short poem about the sea."
+            },
+            {
+              "description": "A request to change or delete company data, which this app cannot do.",
+              "prompt": "Delete every customer account in our CRM that has not paid this year."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release. Nine tools: search_brain, read_page, find_accounts, get_account, list_meetings, get_meeting, list_tasks, read_chat and ask_wise. OAuth sign-in with dynamic client registration; every tool works as the signed-in person, read-only, and every change Wise proposes waits for approval in WiseOrg."
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md"
+    }
+  },
+  "repository": "https://github.com/cheeriotech/wiseorg-plugin",
+  "license": "MIT"
+}
